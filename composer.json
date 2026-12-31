@@ -64,6 +64,11 @@
         },
         "platform": {
             "php": "8.2.0"
+        },
+        "audit": {
+            "ignore": {
+                "CVE-2026-114509": "Fixed in laravel/framework 9.52.24 (same TokenGuard patch as 10.50.4), but the advisory lists all of 9.x. Token guard is not used here either."
+            }
         }
     }
 }
