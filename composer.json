@@ -10,20 +10,21 @@
         "aws/aws-sdk-php": "~3.0",
         "league/flysystem-aws-s3-v3": "~3.0",
         "wrve/wn-ajaxpopup-plugin": "dev-main",
-        "offline/oc-responsiveimages-plugin": "^2.3",
+        "offline/oc-responsiveimages-plugin": "^3.0",
         "winter/wn-tailwindui-plugin": "dev-main",
-        "winter/wn-sentry-plugin": "^2.2"
+        "winter/wn-sentry-plugin": "^2.2",
+        "guzzlehttp/guzzle": "^7.19"
     },
     "require-dev": {
         "phpunit/phpunit": "^9.5.8",
         "mockery/mockery": "^1.4.4",
         "fakerphp/faker": "^1.9.2",
-        "squizlabs/php_codesniffer": "^3.2",
+        "squizlabs/php_codesniffer": "^4.0",
         "php-parallel-lint/php-parallel-lint": "^1.0",
         "dms/phpunit-arraysubset-asserts": "^0.1.0|^0.2.1",
-        "flynsarmy/oc-idehelper-plugin": "dev-master",
         "winter/wn-builder-plugin": "^2.0",
-        "winter/wn-debugbar-plugin": "^4.0"
+        "winter/wn-debugbar-plugin": "^4.0",
+        "barryvdh/laravel-ide-helper": "^2.15"
     },
     "scripts": {
         "post-create-project-cmd": [
@@ -60,6 +61,9 @@
             "composer/installers": true,
             "wikimedia/composer-merge-plugin": true,
             "php-http/discovery": true
+        },
+        "platform": {
+            "php": "8.2.0"
         }
     }
 }
